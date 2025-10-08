@@ -1,0 +1,18 @@
+{
+	"brand": "موفي بوكس",
+	"nav.home": "الرئيسية",
+	"nav.movies": "أفلام",
+	"nav.series": "مسلسلات",
+	"search.placeholder": "ابحث عن عنوان...",
+	"search.button": "بحث",
+	"toggle.movies": "أفلام",
+	"toggle.series": "مسلسلات",
+	"movies.popular": "أفلام شائعة",
+	"series.popular": "مسلسلات شائعة",
+	"by": "البيانات من TMDb",
+	"rating": "التقييم",
+	"genres": "الأنواع",
+	"overview": "القصة",
+	"trailer": "الإعلان",
+	"error.loading": "خطأ في التحميل"
+}

@@ -1,0 +1,18 @@
+{
+	"brand": "MovieBox",
+	"nav.home": "Home",
+	"nav.movies": "Movies",
+	"nav.series": "Series",
+	"search.placeholder": "Search a title...",
+	"search.button": "Search",
+	"toggle.movies": "Movies",
+	"toggle.series": "Series",
+	"movies.popular": "Popular Movies",
+	"series.popular": "Popular Series",
+	"by": "Data by TMDb",
+	"rating": "Rating",
+	"genres": "Genres",
+	"overview": "Overview",
+	"trailer": "Trailer",
+	"error.loading": "Loading error"
+}
